@@ -119,8 +119,8 @@ A clean, responsive, and modern website tailored for a structural engineering an
 ### 5. [⚡ API Live Dashboard](https://github.com/branhamsimiyu8289/data-dashboard-)
 A real-time interactive dashboard connecting to live API endpoints to monitor key data streams, system health, and analytics.
 
-### 6. [📈 Comprehensive Data Analysis Report](https://github.com/branhamsimiyu8289/data-analysis)
-An end-to-end data processing and visualization project delivering actionable insights and data-backed activity intelligence.
+### 6. [🛠️ Customer Complaint](https://github.com/branhamsimiyu8289/customer-complaint)
+An application for recording, organizing, and managing customer complaints efficiently.
 
 ---
 
@@ -147,7 +147,7 @@ I am always open to collaboration, freelance projects, and exciting engineering 
 * <a href="https://branham-simiyu.vercel.app" target="_blank"><img src="https://img.shields.io/badge/Portfolio-FF6B35?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio" width="140" height="32" /></a>
 * <a href="https://wa.me/254786753636" target="_blank"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" width="140" height="32" /></a>
 * <a href="https://t.me/branhamsimiyu76" target="_blank"><img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" width="140" height="32" /></a>
-* <a href="https://www.linkedin.com/in/branham-simiyu" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" width="140" height="32" /></a>
+* <a href="https://www.linkedin.com/in/branham-simiyu" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" width="140" height="32" /></a>
 
 ---
 
