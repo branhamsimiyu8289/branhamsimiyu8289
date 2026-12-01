@@ -87,9 +87,9 @@
 
 I am currently learning Automation and Monetizing AI Skills. [SEE PROGRESS](https://github.com/branhamsimiyu8289/AI-Masterclass-II)
 
-I am a Python Developer specializing in building backend systems, automated workflows, and data-driven applications. My core expertise lies in developing performant REST APIs with FastAPI, creating data analysis tools, and implementing machine learning solutions.
+I am a Python Developer specializing in building backend systems, automated workflows, and data-driven applications. My core expertise lies in developing performant REST APIs with FastAPI, creating custom automation workflows, and transforming complex datasets into clear, actionable insights.
 
-In addition to backend and data engineering, I have strong foundational web development skills in HTML, CSS, and JavaScript, enabling me to craft full-stack tools and interactive live dashboards using modern frameworks and libraries.
+In addition to backend and data engineering, I have strong foundational web development skills in HTML, CSS, and JavaScript, enabling me to craft full-stack tools and interactive live dashboards that deliver both functionality and a polished user experience.
 
 ---
 
@@ -110,8 +110,8 @@ An intelligent health advisory application designed to provide personalized reco
 ### 2. [🐔 Poultry Farm Management System](https://github.com/branhamsimiyu8289/poultry-farm)
 A Python-based poultry farm management system for organizing and managing farm operations.
 
-### 3. [📊 SMP Tracker](https://github.com/branhamsimiyu8289/smp-tracker)
-A custom tracking and monitoring system built to manage and log Self-Mastery Program (SMP) client progress, treatment schedules, and records effectively.
+### 3. [My Advanced App](https://github.com/branhamsimiyu8289/my-advanced-app)
+A custom advanced application built to deliver a modern, feature-rich user experience.
 
 ### 4. [🏗️ Kichuma Structures Website](https://kichuma-structures.vercel.app)
 A clean, responsive, and modern website tailored for a structural engineering and construction solutions provider.
@@ -127,7 +127,7 @@ An end-to-end data processing and visualization project delivering actionable in
 ## 💼 Services I Offer
 
 ### 1. Website Development
-I design and build modern, responsive, and user-friendly websites that help businesses and brands present themselves clearly online. From landing pages to full business websites, I focus on clean, functional, and results-driven experiences.
+I design and build modern, responsive, and user-friendly websites that help businesses and brands present themselves clearly online. From landing pages to full business websites, I focus on clean, efficient code and visually engaging interfaces tailored to client needs.
 
 ### 2. Data Pipeline & Workflow Automation
 Designing and implementing robust Python scripts to automate repetitive data extraction, transformation, processing, and pipeline workflows.
@@ -144,10 +144,10 @@ Leveraging machine learning algorithms to conduct deep data analysis, generate r
 
 I am always open to collaboration, freelance projects, and exciting engineering opportunities. Reach out at:
 
-* <a href="https://branham-simiyu.vercel.app" target="_blank"><img src="https://img.shields.io/badge/Portfolio-FF6B35?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio" width="140" height="28" /></a>
-* <a href="https://wa.me/254786753636" target="_blank"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" width="140" height="28" /></a>
-* <a href="https://t.me/branhamsimiyu76" target="_blank"><img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" width="140" height="28" /></a>
-* <a href="https://www.linkedin.com/in/branham-simiyu" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" width="140" height="28" /></a>
+* <a href="https://branham-simiyu.vercel.app" target="_blank"><img src="https://img.shields.io/badge/Portfolio-FF6B35?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio" width="140" height="32" /></a>
+* <a href="https://wa.me/254786753636" target="_blank"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" width="140" height="32" /></a>
+* <a href="https://t.me/branhamsimiyu76" target="_blank"><img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" width="140" height="32" /></a>
+* <a href="https://www.linkedin.com/in/branham-simiyu" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" width="140" height="32" /></a>
 
 ---
 
