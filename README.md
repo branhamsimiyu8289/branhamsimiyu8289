@@ -110,7 +110,7 @@ An intelligent health advisory application designed to provide personalized reco
 ### 2. [🐔 Poultry Farm Management System](https://github.com/branhamsimiyu8289/poultry-farm)
 A Python-based poultry farm management system for organizing and managing farm operations.
 
-### 3. [My Advanced App](https://github.com/branhamsimiyu8289/my-advanced-app)
+### 3. [💼My Advanced App](https://github.com/branhamsimiyu8289/my-advanced-app)
 A custom advanced application built to deliver a modern, feature-rich user experience.
 
 ### 4. [🏗️ Kichuma Structures Website](https://kichuma-structures.vercel.app)
