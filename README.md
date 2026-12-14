@@ -85,7 +85,7 @@
 
 ## 👨‍💻 About Me
 
-I am currently learning Automation and Monetizing AI Skills. ## [SEE PROGRESS](https://github.com/branhamsimiyu8289/AI-Masterclass-II)
+I am currently learning Automation and Monetizing AI Skills. [SEE PROGRESS]## (https://github.com/branhamsimiyu8289/AI-Masterclass-II)
 
 I am a Python Developer specializing in building backend systems, automated workflows, and data-driven applications. My core expertise lies in developing performant REST APIs with FastAPI, creating full-stack Python applications, and applying machine learning to solve real-world problems.
 
