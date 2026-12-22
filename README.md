@@ -89,7 +89,9 @@ I am currently learning Automation and Monetizing AI Skills.
 
 ## [SEE PROGRESS](https://github.com/branhamsimiyu8289/AI-Masterclass-II)
 
-I am a Python Developer specializing in building backend systems, automated workflows, and data-driven applications. My core expertise lies in developing performant REST APIs with FastAPI, creating full-stack Python applications, and applying machine learning to solve real-world problems.
+I am a Python Developer specializing in building backend systems, automated workflows, and data-driven applications. 
+
+My core expertise lies in developing performant REST APIs with FastAPI, creating full-stack Python applications, and applying machine learning to solve real-world problems.
 
 In addition to backend and data engineering, I have strong foundational web development skills in HTML, CSS, and JavaScript, enabling me to craft full-stack tools and interactive live dashboards that are both functional and user-friendly.
 
