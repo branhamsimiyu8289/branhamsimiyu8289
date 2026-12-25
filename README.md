@@ -148,7 +148,6 @@ Leveraging machine learning algorithms to conduct deep data analysis, generate r
 
 I am always open to collaboration, freelance projects, and exciting engineering opportunities. Reach out at:
 
-* <a href="https://branham-simiyu.vercel.app" target="_blank"><img src="https://img.shields.io/badge/Portfolio-FF6B35?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio" width="220" height="40" /></a>
 * <a href="https://wa.me/254786753636" target="_blank"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" width="140" height="40" /></a>
 * <a href="https://t.me/branhamsimiyu76" target="_blank"><img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" width="140" height="40" /></a>
 * <a href="https://www.linkedin.com/in/branham-simiyu" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" width="140" height="40" /></a>
